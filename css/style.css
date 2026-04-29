@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100;400;700&display=swap');
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background: #e0e0e0;
+  color: #707070;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* Contenedor flexible pero centrado */
+.container {
+  max-width: 100% !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+/* Forzamos que todas las tarjetas midan lo mismo que la original */
+.back-card, .forecast-card {
+  width: 350px !important; /* Ancho fijo para que no se estiren */
+  border-radius: 40px !important;
+  background: white;
+  margin: 15px auto;
+  overflow: hidden;
+  border: none;
+}
+
+.form-rounded {
+  border-radius: 2em;
+  width: 350px;
+  margin: auto;
+}
+
+.city-name {
+  position: absolute;
+  width: 100%;
+}
+
+.city-name p {
+  font-size: 16pt;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.temp span {
+  font-weight: 100;
+  font-size: 4.5em;
+  letter-spacing: -3px;
+  white-space: nowrap;
+}
+
+.card-mid {
+  line-height: 0.8;
+  margin-top: 20px;
+}
+
+.condition {
+  line-height: 1.1em;
+  font-weight: 700;
+  font-size: 1.1em;
+  text-transform: capitalize;
+}
+
+.icon-container {
+  border-radius: 100%;
+  width: 100px;
+  height: 100px;
+  background: #202020;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 25px auto;
+}
+
+.card-bottom {
+  line-height: 0.6;
+}
+
+.card-bottom span {
+  font-size: 12px;
+}
+
+.card-bottom p {
+  font-size: 45px;
+  font-weight: 100;
+  letter-spacing: -2px;
+  margin-bottom: 10px;
+}
+
+/* Contenedor de los días siguientes */
+.forecast-row {
+  display: flex;
+  flex-wrap: wrap; /* Para que si no caben, bajen */
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
